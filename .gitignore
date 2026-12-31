@@ -1,0 +1,29 @@
+# local paths
+config_local.m
+
+# data, results and trained models (never commit patient-derived files)
+*.mat
+*.csv
+*.edf
+*.set
+*.fdt
+*.emf
+*.png
+*.svg
+*.fig
+Results/
+results/
+Figures/
+Tables/
+
+# released healthy-cohort model (public ANPHY-Sleep data) may be committed here
+!release/
+!release/ANPHY_Scalp_N2N3_Tracker_*.mat
+
+# MATLAB / OS
+*.asv
+*.m~
+*.mex*
+slprj/
+.DS_Store
+Thumbs.db
